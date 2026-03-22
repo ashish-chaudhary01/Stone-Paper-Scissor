@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+    text-align: center;
+    color: white;
+    user-select: none;
+}
+
+body{
+    background-color: #18191B;
+}
+
+.heading{
+    font-size: 2rem;
+    padding: 0.9rem 0;
+    color: #FFF;
+    text-align: center;
+    background-color: #072446;
+}
+
+.container{
+    width: 100%;
+    display: flex;
+    gap: 1rem 4rem;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+    margin: 4rem 0 0;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.choice{
+    font-size: 5rem;
+    padding: 0.9rem;
+    border-radius: 50%;
+    background-color: #b74b4b;
+    text-align: center;
+    transition: 0.2s ease;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+.choice:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 1rem rgba(0,0,0,0.2);
+    background-color: #dc4040;
+}
+
+.score-board{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 1rem 3rem;
+    padding: 1rem 1rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.status{
+    width: 50%;
+    padding: 1rem 0;
+    margin: 1rem auto;
+    font-size: 1.3rem;
+    background-color: #51565d;
+    border-radius: 0.3rem;
+}
+
+.reset{
+    padding: 10px 25px;
+    color: #fff;
+    background-color: #072446;
+    border: none;
+    font-size: 1.2rem;
+    border-radius: 30px;
+}
+
+.reset:hover{
+    box-shadow: 0 0 8px rgba(255,255,255,0.1);
+    background-color: #063061;
+}
